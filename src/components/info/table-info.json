@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_info_table_infos",
+  "info": {
+    "displayName": "table-info"
+  },
+  "options": {},
+  "attributes": {
+    "Location": {
+      "type": "string"
+    },
+    "Client": {
+      "type": "string"
+    },
+    "Date": {
+      "type": "string"
+    },
+    "Budget": {
+      "type": "string"
+    },
+    "Area": {
+      "type": "string"
+    },
+    "Type": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

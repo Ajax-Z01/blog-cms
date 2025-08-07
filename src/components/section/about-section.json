@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_section_about_sections",
+  "info": {
+    "displayName": "section"
+  },
+  "options": {},
+  "attributes": {
+    "header": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "checklist": {
+      "type": "component",
+      "component": "general.text-item",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

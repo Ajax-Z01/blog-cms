@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_info_item_infos",
+  "info": {
+    "displayName": "item-info"
+  },
+  "options": {},
+  "attributes": {
+    "property": {
+      "type": "string"
+    },
+    "value": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

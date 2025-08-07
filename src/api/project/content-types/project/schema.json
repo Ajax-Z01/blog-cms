@@ -1,0 +1,65 @@
+{
+  "kind": "collectionType",
+  "collectionName": "projects",
+  "info": {
+    "singularName": "project",
+    "pluralName": "projects",
+    "displayName": "Project"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "title",
+      "required": true
+    },
+    "subtitle": {
+      "type": "string",
+      "required": true
+    },
+    "location": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    },
+    "image": {
+      "type": "media",
+      "multiple": true,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files"
+      ]
+    },
+    "details": {
+      "type": "component",
+      "component": "general.text-item",
+      "repeatable": true
+    },
+    "sections": {
+      "type": "component",
+      "component": "section.about-section",
+      "repeatable": true
+    },
+    "info": {
+      "type": "component",
+      "component": "info.table-info",
+      "repeatable": false
+    },
+    "info_contact": {
+      "type": "component",
+      "component": "info.contact-info",
+      "repeatable": false
+    }
+  }
+}

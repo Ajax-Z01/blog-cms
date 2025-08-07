@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_general_text_items",
+  "info": {
+    "displayName": "text-item"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

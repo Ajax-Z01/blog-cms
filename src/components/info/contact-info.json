@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_info_contact_infos",
+  "info": {
+    "displayName": "contact-info"
+  },
+  "options": {},
+  "attributes": {
+    "address": {
+      "type": "string"
+    },
+    "emails": {
+      "type": "component",
+      "component": "general.text-item",
+      "repeatable": true
+    },
+    "phones": {
+      "type": "component",
+      "component": "general.text-item",
+      "repeatable": true
+    },
+    "socials": {
+      "type": "component",
+      "component": "social.social-link",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}
